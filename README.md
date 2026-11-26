@@ -1,5 +1,7 @@
 # Anchorgating
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24573056.svg)](https://doi.org/10.5281/zenodo.24573056)
+
 브라우저에서 바로 여는 FACS 게이팅·그림 도구입니다. Apoptosis(Annexin V / 7-AAD·PI)와 cell cycle(PI DNA content) 분석에 맞춰 만들었고, 설치 없이 `index.html` 하나로 동작합니다.
 
 A zero-install, single-file web app for FACS gating and publication figures (apoptosis & cell cycle).
@@ -67,13 +69,13 @@ python3 build.py        # src/ → index.html
 
 ## 인용 · 라이선스
 
-MIT License — `LICENSE` 참조. 논문에 사용했다면 저장소 주소와 버전(`VERSION`, 앱 화면 상단에도 표시됩니다)을 적어 주세요. 인용 정보는 `CITATION.cff`에 있으며(저장소 우측의 "Cite this repository"), Zenodo DOI는 발급 후 여기에 추가할 예정입니다.
+MIT License — `LICENSE` 참조. 논문에 사용했다면 저장소 주소와 버전(`VERSION`, 앱 화면 상단에도 표시됩니다)을 적어 주세요. 인용 정보는 `CITATION.cff`에 있으며(저장소 우측의 "Cite this repository"), Zenodo DOI는 [10.5281/zenodo.24573056](https://doi.org/10.5281/zenodo.24573056)입니다. 이 DOI는 항상 최신 버전을 가리키며, 사용한 버전을 정확히 남기려면 Zenodo 페이지에서 해당 버전의 DOI를 쓰세요(v0.9.4: [10.5281/zenodo.24573057](https://doi.org/10.5281/zenodo.24573057)).
 
 ### 논문 Methods 예시 (Example Methods text)
 
 #### Software
 
-> Flow cytometry data were analyzed using Anchorgating (v0.9.4; https://smcho-ssj.github.io/anchorgating/), an open-source, browser-based flow cytometry gating and visualization tool that performs all computation client-side, with no data transmitted to a server. Anchorgating supports hierarchical (sequential) gating on dot, density, or contour plots; quadrant and histogram-region gating; linear, logarithmic, and biexponential axis transformation with spillover compensation; and gate propagation across paired samples within an experiment ("anchor" gating). Gated population statistics, publication-format figures, and gate-template files are exported directly from the tool.
+> Flow cytometry data were analyzed using Anchorgating (v0.9.4; https://doi.org/10.5281/zenodo.24573057; https://smcho-ssj.github.io/anchorgating/), an open-source, browser-based flow cytometry gating and visualization tool that performs all computation client-side, with no data transmitted to a server. Anchorgating supports hierarchical (sequential) gating on dot, density, or contour plots; quadrant and histogram-region gating; linear, logarithmic, and biexponential axis transformation with spillover compensation; and gate propagation across paired samples within an experiment ("anchor" gating). Gated population statistics, publication-format figures, and gate-template files are exported directly from the tool.
 
 #### Apoptosis
 
